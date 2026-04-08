@@ -1,0 +1,26 @@
+[project]
+name = "nebula-cors"
+version = "0.0.1"
+description = "An add-on for Nebula that provides CORS support"
+readme = "README.md"
+
+authors = [
+    {name = "VxidDev"}
+]
+
+requires-python = ">=3.10"
+
+dependencies = [
+    "nebula-core"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nebula_cors*"]
+
+[build-system]
+requires = ["setuptools>=65.5.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.urls]
+Homepage = "https://github.com/VxidDev/nebula-cors"
